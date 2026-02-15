@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>解药公司 - 治愈世界。重塑未来。</title>
+    <style>
+        /* 基础样式 */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px 0;
+        }
+        header {
+            background-color: #004a7c;
+            color: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #79cff5;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            padding: 5px 10px;
+            border-radius: 3px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #00609b;
+        }
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        h1, h2, h3 {
+            color: #004a7c;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .hero {
+            background-color: #e6f2ff;
+            text-align: center;
+            padding: 80px 0;
+        }
+        .hero h1 {
+            font-size: 48px;
+            color: #002840;
+        }
+        .hero p {
+            font-size: 20px;
+            margin-top: 10px;
+            color: #555;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #d9534f; /* 红色突出紧迫性 */
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #c9302c;
+        }
+
+        /* 概览卡片样式 */
+        .card-grid {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            flex: 1;
+            text-align: center;
+        }
+        .card h3 {
+            margin-top: 0;
+            font-size: 18px;
+        }
+        .progress-bar {
+            background-color: #eee;
+            border-radius: 5px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+        .progress-fill {
+            height: 20px;
+            width: 58%; /* 模拟进度 */
+            background-color: #5cb85c;
+            text-align: center;
+            color: white;
+            line-height: 20px;
+            font-size: 14px;
+        }
+        .threat-level {
+            font-size: 32px;
+            font-weight: bold;
+            color: #d9534f; /* 红色 */
+        }
+
+        /* R&D Table 样式 */
+        .rd-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        .rd-table th, .rd-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .rd-table th {
+            background-color: #004a7c;
+            color: white;
+        }
+        .rd-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">🧬 解药公司</div>
+            <nav>
+                <a href="#home">主页</a>
+                <a href="#mission">我们的任务</a>
+                <a href="#rnd">研发中心</a>
+                <a href="#partner">全球合作</a>
+                <a href="#updates">最新进展</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>“治愈世界。重塑未来。”</h1>
+            <p>在全球大流行病面前，我们的行动决定了人类的命运。</p>
+            <a href="#rnd" class="cta-button">启动您的解药研究</a>
+        </div>
+    </section>
+
+    <div class="container card-grid">
+        <div class="card">
+            <h3>🔥 全球威胁等级</h3>
+            <div class="threat-level">🔴 极高</div>
+            <p><small>实时追踪病原体传播速度和致命性。</small></p>
+        </div>
+        <div class="card">
+            <h3>🔬 解药研发进度</h3>
+            <div class="progress-bar">
+                <div class="progress-fill">58% 完成</div>
+            </div>
+            <p><small>从基因测序到临床试验的每一步突破。</small></p>
+        </div>
+        <div class="card">
+            <h3>🤝 全球医疗资源</h3>
+            <p style="font-size: 24px; font-weight: bold; color: #007bff;">45% 覆盖率</p>
+            <p><small>追踪疫苗分发、隔离措施和资源部署情况。</small></p>
+        </div>
+    </div>
+    
+    <section id="mission">
+        <div class="container">
+            <h2>与时间赛跑：我们的承诺</h2>
+            <p style="text-align: center; margin-bottom: 40px;">我们不是一家普通的制药公司，我们是全球抵御生物威胁的最后防线。我们的目标是迅速理解、遏制并最终治愈任何新出现的病原体，同时管理社会秩序和全球合作。</p>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h3>🔍 快速鉴定</h3>
+                    <p>利用最新的基因测序技术，在病原体变异之前锁定其弱点。</p>
+                </div>
+                <div class="card">
+                    <h3>🛡️ 有效遏制</h3>
+                    <p>通过协调国际社会，实施隔离、追踪接触者和关闭边境等措施，减缓传播。</p>
+                </div>
+                <div class="card">
+                    <h3>💉 安全疗法</h3>
+                    <p>以前所未有的速度开发、测试和分发安全的解药和疫苗。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rnd" style="background-color: #fff;">
+        <div class="container">
+            <h2>🔬 研发中心：从实验室到全球部署</h2>
+
+            <h3>解药开发要素</h3>
+            <table class="rd-table">
+                <thead>
+                    <tr>
+                        <th>要素 (Component)</th>
+                        <th>描述 (Description)</th>
+                        <th>当前状态 (Current Status)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>**基因测序**</td>
+                        <td>🔬 识别病原体蓝图并确定其关键特征。</td>
+                        <td>**等级 3/5** (快速变异应对)</td>
+                    </tr>
+                    <tr>
+                        <td>**生物疗法**</td>
+                        <td>🧬 研究基于蛋白质、抗体或基因编辑的疗法。</td>
+                        <td>**进展中** (临床前测试)</td>
+                    </tr>
+                    <tr>
+                        <td>**药物疗法**</td>
+                        <td>💊 开发传统的小分子药物来治疗症状或靶向病毒复制。</td>
+                        <td>**等级 2/5** (广谱抗病毒)</td>
+                    </tr>
+                    <tr>
+                        <td>**疫苗**</td>
+                        <td>💉 刺激人体免疫系统产生抵抗力。</td>
+                        <td>**等级 4/5** (mRNA技术平台)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <blockquote style="margin-top: 30px; padding: 15px; background-color: #ffe0e0; border-left: 5px solid #d9534f;">
+                **科学焦点:** 病原体已进化出新的抵抗性特征：耐热性增加。我们需要投入更多资源在**生物疗法**的抗变异研究上。
+            </blockquote>
+        </div>
+    </section>
+
+    <section id="partner">
+        <div class="container">
+            <h2>🤝 全球合作：团结一致</h2>
+
+            <div class="card-grid">
+                <div class="card" style="text-align: left;">
+                    <h3>政治合作</h3>
+                    <p><strong>当前政策:</strong> 跨国隔离措施、国际旅行限制。</p>
+                    <p><strong>挑战:</strong> 需要更多资金来资助下一阶段的临床试验。</p>
+                </div>
+                <div class="card" style="text-align: left;">
+                    <h3>公共卫生措施</h3>
+                    <p><strong>当前实施:</strong> 紧急医院建设、接触者追踪。</p>
+                    <p><strong>挑战:</strong> 公众不信任度正在上升，急需增加**公共宣传**。</p>
+                </div>
+                <div class="card" style="text-align: left;">
+                    <h3>物流与资源</h3>
+                    <p><strong>当前状态:</strong> 医疗资源空运、冷链分发网络。</p>
+                    <p><strong>挑战:</strong> 某些**高传染性区域**的资源部署受限。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="updates" style="background-color: #fff;">
+        <div class="container">
+            <h2>📢 最新进展 (Data Log)</h2>
+            <ul style="list-style-type: none; padding: 0;">
+                <li style="border-bottom: 1px solid #eee; padding: 15px 0;">
+                    <span style="font-weight: bold; color: #d9534f;">【科学警报】2025年11月29日：</span> **紧急声明：** 病原体已突破现有疫苗的初始防御。需立即加速**生物疗法**研究。
+                </li>
+                <li style="border-bottom: 1px solid #eee; padding: 15px 0;">
+                    <span style="font-weight: bold; color: #5cb85c;">【遏制成果】2025年11月28日：</span> **区域报告：** 欧洲和北美地区成功实施全面**隔离**，传播速度下降15%。
+                </li>
+                <li style="padding: 15px 0;">
+                    <span style="font-weight: bold; color: #007bff;">【政治支持】2025年11月27日：</span> **合作公告：** 联合国世界卫生组织承诺提供50亿美元用于解药**分发**物流。
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <footer style="background-color: #002840; color: white; padding: 30px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2025 解药公司 (The Cure Initiative) | 模拟网站</p>
+            <p><small>免责声明：本网站是对《瘟疫公司：解药》游戏的模拟。旨在教育和娱乐目的。</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>
